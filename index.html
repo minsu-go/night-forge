@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>밤의 대장간 - 새 주소로 이사했어요</title>
+<meta property="og:title" content="밤의 대장간">
+<meta property="og:description" content="새 주소로 이사했어요. 눌러서 이어 하세요.">
+<meta property="og:image" content="https://nightforge-game.github.io/thumb.png">
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#120d0b;color:#f6ece2;font:16px/1.6 system-ui,sans-serif;text-align:center;padding:24px}a{background:#ff7a1a;color:#1d0f08;font-weight:800;text-decoration:none;border-radius:14px;padding:14px 26px}</style>
+</head>
+<body>
+<p>밤의 대장간이 새 주소로 이사했어요.<br>잠시 뒤 자동으로 넘어가요.</p>
+<a id="go" href="https://nightforge-game.github.io/">새 주소로 가기</a>
+<script>
+var to="https://nightforge-game.github.io/";
+try{var s=localStorage.getItem("night-forge-sword-v1");if(s)to+="#move="+encodeURIComponent(s)}catch(e){}
+document.getElementById("go").href=to;
+setTimeout(function(){location.replace(to)},800);
+</script>
+</body>
+</html>
